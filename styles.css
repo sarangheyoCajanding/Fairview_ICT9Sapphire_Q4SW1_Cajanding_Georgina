@@ -1,0 +1,36 @@
+body {
+    background: linear-gradient(to right, #6c5ce7, #74b9ff);
+    font-family: Arial;
+}
+
+.login-box {
+    width: 300px;
+    border-radius: 20px;
+    background: #636e72;
+    color: white;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+input {
+    border-radius: 20px !important;
+    text-align: center;
+}
+
+.btn-primary {
+    border-radius: 20px;
+    background-color: #00cec9;
+    border: none;
+}
+
+.btn-light {
+    border-radius: 20px;
+}
+
+#instructions {
+    color: white;
+}
+
+#checkMsg {
+    color: #dfe6e9;
+    font-style: italic;
+}
